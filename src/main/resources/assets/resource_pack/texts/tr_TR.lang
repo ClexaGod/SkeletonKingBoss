@@ -1,0 +1,29 @@
+entity.rt:king_skeleton.name=İskelet Kral
+entity.rt:skeleton_troop.name=İskelet Muhafız
+entity.rt:skeleton_troop_archer.name=İskelet Okçu Muhafız
+entity.rt:skeleton_cursed.name=Lanetli İskelet
+entity.rt:skeleton_ghost.name=İskelet Hayalet
+
+item.spawn_egg.entity.rt:king_skeleton.name=İskelet Kral Çağırma Yumurtası
+item.spawn_egg.entity.rt:skeleton_troop.name=İskelet Muhafız Çağırma Yumurtası
+item.spawn_egg.entity.rt:skeleton_troop_archer.name=İskelet Okçu Muhafız Çağırma Yumurtası
+
+action.interact.take=Al
+item.rt:cursed_torch=Lanetli Meşale
+item.sk.necrobookarchers.name=Nekro Kitabı: İskelet Okçular
+item.sk.necrobooktroops.name=Nekro Kitabı: İskelet Muhafızlar
+item.sk.necrobookhorse.name=Nekro Kitabı: İskelet Atı
+item.sk.skeletonsword.name=İskelet Kılıcı
+item.sk.darkskeletonsword.name=Karanlık İskelet Kılıcı
+item.rt:purified_fire=Arındırılmış Ateş
+item.spawn_egg.entity.rt:cursed_land.name=Lanetli Toprak
+item.spawn_egg.entity.rt:skeleton_book.name=İskelet Kral Kitabı - Yere yerleştir.
+action.interact.use.button.book=Sayfa çevir
+
+sk:necro_books=Nekro Kitapları
+
+cursed.torch.1=Sen kimsin?
+cursed.torch.2=İyi gidiyorsun
+cursed.torch.3=Meşaleyi beslemeye devam et
+cursed.torch.4=Kaosu getir!
+cursed.torch.5=Gelişime hazır mısın?

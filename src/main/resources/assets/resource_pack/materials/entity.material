@@ -1,0 +1,11 @@
+{
+ "materials":{
+     "version": "1.0.0",  
+        "shadow:entity_emissive_alpha":{
+            "+defines": ["USE_ONLY_EMISSIVE"]
+        },
+        "glowin:entity_alphablend":{
+            "+states": ["InvertCulling"]
+        }
+    }   
+}

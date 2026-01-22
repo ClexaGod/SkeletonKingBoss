@@ -1,0 +1,83 @@
+{
+  "namespace": "hud",
+  "full_skeleton@full_skeleton_bar": {
+    "clip_pixelperfect": false,
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio",
+        "binding_type": "collection",
+        "binding_collection_name": "$progress_bar_collection"
+      }
+    ]
+  },
+  "skeleton": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [ 0, 0 ],
+    "size": [ 182, 30 ],
+    "controls": [
+      {
+        "empty_ent_bar@empty_skeleton_bar": { "layer": 1 }
+      },
+      {
+        "full_skeleton@full_skeleton": { "layer": 2 }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "(#bossName = 'Skeleton King')",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#visible"
+      }
+    ]
+  },
+  "full_skeleton_bar": {
+    "type": "image",
+    "texture": "textures\/ui\/full_skeleton",
+    "clip_direction": "left",
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#clip_ratio"
+      }
+    ]
+  },
+  "empty_skeleton_bar": {
+    "type": "image",
+    "texture": "textures\/ui\/empty_skeleton"
+  },
+  "boss_health_panel": {
+    "type": "panel",
+    "size": [ 182, 30 ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "$progress_bar_collection": "boss_bars",
+    "controls": [
+      {
+        "boss_name@boss_name_panel": { "layer": 3 }
+      },
+      {
+        "progress_bar_for_collections@common.progress_bar_for_collections": {
+          "offset": [ 0, 10 ]
+        }
+      },
+      {
+        "skeleton@skeleton": {
+          "offset": [ 0, -5 ],
+          "layer": 2
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#bar_visible",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#visible"
+      }
+    ]
+  }
+}

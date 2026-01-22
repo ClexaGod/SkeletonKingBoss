@@ -1,0 +1,195 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.king.skeleton": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"transitions": [
+						{"spawn": "query.is_emerging && query.variant != 1"},
+						{"phase_one": "query.is_emerging && query.variant == 1"}
+					]
+				},
+				"spawn": {
+					"animations": ["spawn_animation"],
+					"transitions": [
+						{"default": "!query.is_emerging"}
+					]
+				},
+				"phase_one": {
+					"animations": ["phase_one_animation"],
+					"transitions": [
+						{"phase_two": "!query.is_emerging && query.variant == 2"}
+					]
+				},
+				"phase_two": {
+					"animations": ["phase_two_animation"],
+					"transitions": [
+						{"default": "query.all_animations_finished"}
+					]
+				}
+			}
+		},
+		"controller.animation.king.skeleton.cape": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"animations": ["capa_animation"],
+					"transitions": [
+						{"move1": "query.ground_speed"}
+					],
+					"blend_transition": 1
+				},
+				"move1": {
+					"animations": ["capa_move_animation"],
+					"transitions": [
+						{"default": "!query.ground_speed"}
+					],
+					"blend_transition": 1
+				}
+			}
+		},
+		"controller.animation.king.skeleton.move": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"transitions": [
+						{"move1": "query.ground_speed && query.variant != 2 && !query.is_emerging && query.variant != 3"},
+						{"move2": "query.ground_speed && query.variant == 2 && query.variant != 3"}
+					],
+					"blend_transition": 1
+				},
+				"move1": {
+					"animations": ["move"],
+					"transitions": [
+						{"default": "!query.ground_speed || query.variant == 2 || query.is_emerging || query.variant == 3"}
+					],
+					"blend_transition": 1
+				},
+				"move2": {
+					"animations": ["move2"],
+					"transitions": [
+						{"default": "!query.ground_speed || query.variant == 3"}
+					],
+					"blend_transition": 1
+				}
+			}
+		},
+		"controller.animation.king.skeleton.ataque": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"transitions": [
+						{"ataque1": "query.is_delayed_attacking && query.variant != 2"},
+						{"ataque2": "query.is_charged || query.is_charging"}
+					]
+				},
+				"ataque1": {
+					"animations": ["ataque_animation"],
+					"transitions": [
+						{"default": "!query.is_delayed_attacking"}
+					]
+				},
+				"ataque2": {
+					"animations": ["ataque2_animation"],
+					"transitions": [
+						{"default": "query.all_animations_finished"}
+					]
+				}
+			}
+		},
+		"controller.animation.king.skeleton.invocar": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"transitions": [
+						{"spawn": "query.is_casting"}
+					]
+				},
+				"spawn": {
+					"animations": ["invocar_animation"],
+					"transitions": [
+						{"default": "query.all_animations_finished"}
+					],
+					"blend_transition": 1
+				}
+			}
+		},
+		"controller.animation.king.skeleton.invocar_runas": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"animations": ["invocar_default_animation"],
+					"transitions": [
+						{"spawn": "query.is_casting"}
+					]
+				},
+				"spawn": {
+					"animations": ["invocar_runas_animation"],
+					"transitions": [
+						{"default": "query.all_animations_finished"}
+					]
+				}
+			}
+		},
+		"controller.animation.king.skeleton.default": {
+			"initial_state": "phase_one",
+			"states": {
+				"phase_one": {
+					"animations": ["default_animation"],
+					"transitions": [
+						{"phase_two": "query.variant == 2 || query.variant == 3"}
+					]
+				},
+				"phase_two": {
+					"animations": ["default2_animation"],
+					"transitions": [
+						{"phase_one": "query.variant == 1"}
+					],
+					"blend_transition": 1
+				}
+			}
+		},
+		"controller.animation.king.skeleton.vortex": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"animations": ["aura_default_animation"],
+					"transitions": [
+						{"vortex_intro": "query.variant == 2 && query.variant != 3"}
+					]
+				},
+				"vortex_intro": {
+					"animations": ["aura_intro_animation"],
+					"transitions": [
+						{"finish": "query.all_animations_finished"}
+					],
+					"blend_transition": 1
+				},
+				"finish": {
+					"transitions": [
+						{"default": "query.variant == 3"}
+					],
+					"blend_transition": 1
+				}
+			}
+		},
+		"controller.animation.king.skeleton.death": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"transitions": [
+						{"death": "query.variant == 3"}
+					]
+				},
+				"death": {
+					"animations": ["death_animation"],
+					"transitions": [
+						{"default": "query.all_animations_finished"}
+					],
+					"blend_transition": 1
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rt:king_skeleton",
+      "materials": {
+        "default": "skeleton"
+      },
+      "textures": {
+        "default": "textures/entity/king_skeleton/king_skeleton",
+        "default2": "textures/entity/king_skeleton/dark_king_skeleton"
+      },
+      "geometry": {
+        "default": "geometry.king.skeleton",
+        "default2": "geometry.king2.skeleton"
+      },
+      "scripts": {
+        "scale": "2",
+        "animate": [
+          {
+            "bats_animation": "query.variant == 2 || query.variant == 3"
+          },
+          "spawn_controller",
+          "move_controller",
+          "ataque_controller",
+          "capa_controller",
+          "look_at_target",
+          "invocar_controller",
+          "default_controller",
+          "face_player_aura_animation",
+          "death_controller"
+        ],
+        "should_update_effects_offscreen": "1.0"
+      },
+      "animations": {
+        "spawn_controller": "controller.animation.king.skeleton",
+        "move_controller": "controller.animation.king.skeleton.move",
+        "ataque_controller": "controller.animation.king.skeleton.ataque",
+        "capa_controller": "controller.animation.king.skeleton.cape",
+        "invocar_controller": "controller.animation.king.skeleton.invocar",
+        "default_controller": "controller.animation.king.skeleton.default",
+        "death_controller": "controller.animation.king.skeleton.death",
+        "look_at_target": "animation.warden.look_at_target.default",
+        "capa_animation": "animation.king.skeleton.capa",
+        "capa_move_animation": "animation.king.skeleton.capa_in_move",
+        "move": "animation.king.skeleton.move",
+        "move2": "animation.king.skeleton.move2",
+        "ataque_animation": "animation.king.skeleton.ataque",
+        "ataque2_animation": "animation.king.skeleton.ataque2",
+        "invocar_animation": "animation.king.skeleton.invocar",
+        "default_animation": "animation.king.skeleton.default",
+        "default2_animation": "animation.king.skeleton.default2",
+        "spawn_animation": "animation.king.skeleton.spawn",
+        "phase_two_animation": "animation.king.skeleton.phase_two",
+        "phase_one_animation": "animation.king.skeleton.phase_one",
+        "bats_animation": "animation.king.skeleton.bats",
+        "face_player_aura_animation": "animation.face_player_aura",
+        "death_animation": "animation.king2.skeleton.death",
+        "theme_phase_one_sound": "animation.theme.phase_one",
+        "theme_phase_two_sound": "animation.theme.phase_two"
+      },
+      "render_controllers": [
+        {
+          "controller.render.king_skeleton_phase_one": "query.variant != 2 && query.variant != 3"
+        },
+        {
+          "controller.render.king_skeleton_phase_two": "query.variant == 2 && !query.is_emerging || query.variant == 3 && !query.is_emerging"
+        }
+      ],
+      "spawn_egg": {
+				"texture": "skeleton_king_egg",
+				"texture_index": 0
+			},
+      "sound_effects": {
+        "bats": "sonidos.king_skeleton.bats",
+        "digging": "sonidos.king_skeleton.digging",
+        "ravager": "mob.ravager.celebrate",
+        "atack": "sonidos.skeleton.atack",
+        "move": "sonidos.skeleton.move",
+        "loadshot": "sonidos.skeleton.loadshot",
+        "phase_one": "sonidos.king_skeleton.phase_one",
+        "phase_two": "sonidos.king_skeleton.phase_two",
+        "phase_two_fx": "sonidos.skeleton.phase_two_fx",
+        "phase_two_fx2": "sonidos.skeleton.phase_two_fx2"
+      },
+      "particle_effects": {
+        "vortex": "rt:vortex",
+        "digging": "minecraft:warden_dig",
+        "phase_two_explosion": "rt:phase_two_explosion"
+      }
+    }
+  }
+}

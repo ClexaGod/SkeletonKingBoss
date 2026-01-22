@@ -1,0 +1,92 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.arrays": {
+      "arrays": {
+        "textures": {
+          "Array.skins": [
+            "Texture.default",
+            "Texture.default2",
+            "Texture.default3"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [
+        "Array.skins[query.variant]"
+      ],
+      "is_hurt_color": {
+				"r": "0.5",
+				"g": "0.5",
+				"b": "0.5",
+        "a": "0.5"
+			}
+    },
+    "controller.render.arrays.archer": {
+      "arrays": {
+        "textures": {
+          "Array.skins": [
+            "Texture.default",
+            "Texture.default2"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [
+        "Array.skins[query.variant]"
+      ],
+      "is_hurt_color": {
+				"r": "0.5",
+				"g": "0.5",
+				"b": "0.5",
+        "a": "0.5"
+			}
+    },
+    "controller.render.king_skeleton_phase_one": {
+      "geometry": "Geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "Texture.default" ],
+      "is_hurt_color": {
+				"r": "0.4",
+				"g": "0.4",
+				"b": "0.4",
+        "a": "0.4"
+			}
+    },
+    "controller.render.king_skeleton_phase_two": {
+      "geometry": "Geometry.default2",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "Texture.default2" ],
+      "is_hurt_color": {
+				"r": "0.5",
+				"g": "0.5",
+				"b": "0.5",
+        "a": "0.5"
+			},
+      "overlay_color": {
+        "r": "(Math.sin(query.life_time * 300.0) + 1.0) * -0.1",
+        "g": "(Math.sin(query.life_time * 300.0) + 1.0) * -0.1",
+        "b": "(Math.sin(query.life_time * 300.0) + 1.0) * -0.1",
+        "a": "0.2"
+      }
+    },
+    "controller.render.skeleton_book": {
+      "arrays": {
+        "textures": {
+          "Array.skins": [
+            "Texture.page1",
+            "Texture.page2",
+            "Texture.page3"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [
+        "Array.skins[query.variant]"
+      ]
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "sonidos.king_skeleton.bats": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/bats",
+        "volume": 0.5,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.king_skeleton.digging": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/digging",
+        "volume": 0.3,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.king_skeleton.necro_book_summon": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/necro_book_summon",
+        "volume": 1,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.king_skeleton.digging_troop": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/digging_troop",
+        "volume": 0.1,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.torch.execute": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/execute_by_torch",
+        "volume": 1,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.torch.charge1": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/charge1",
+        "volume": 1,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.torch.charge2": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/charge2",
+        "volume": 1,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.torch.charge3": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/charge3",
+        "volume": 1,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.torch.charge4": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/charge4",
+        "volume": 1,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.skeleton.atack": {
+    "category": "hostile",
+    "max_distance": 15.3,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/atack",
+        "volume": 1.5,
+        "weight": 10,
+        "load_on_low_memory": true,
+        "stream": true
+      }
+    ]
+  },
+  "sonidos.skeleton.loadshot": {
+    "category": "hostile",
+    "max_distance": 25.3,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/loadshot",
+        "volume": 1,
+        "weight": 10,
+        "load_on_low_memory": true,
+        "stream": true
+      }
+    ]
+  },
+  "sonidos.skeleton.move": {
+    "category": "hostile",
+    "max_distance": 20.3,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/move",
+        "volume": 0.5,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.skeleton.phase_two_fx": {
+    "category": "hostile",
+    "max_distance": 20.3,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/phase_two_fx",
+        "volume": 0.5,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.skeleton.phase_two_fx2": {
+    "category": "hostile",
+    "max_distance": 20.3,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/phase_two_fx2",
+        "volume": 0.5,
+        "weight": 10
+      }
+    ]
+  },
+  "sonidos.king_skeleton.phase_one": {
+    "category": "hostile",
+    "max_distance": 25.3,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": false,
+        "name": "sounds/king_skeleton/phase_one",
+        "volume": 0.2,
+        "weight": 10,
+        "load_on_low_memory": true,
+        "stream": true
+      }
+    ]
+  },
+  "sonidos.king_skeleton.phase_two": {
+    "category": "hostile",
+    "max_distance": 25.3,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": false,
+        "name": "sounds/king_skeleton/phase_two",
+        "volume": 0.2,
+        "weight": 9,
+        "load_on_low_memory": true,
+        "stream": true
+      }
+    ]
+  },
+  "sonidos.king_skeleton.death_bell": {
+    "__use_legacy_max_distance" : "true",
+    "category": "ambient",
+    "max_distance" : 25.0,
+    "min_distance": 5.0,
+    "sounds" : [ "sounds/king_skeleton/death_bell" ]
+  },
+  "sonidos.skeleton.book.open": {
+    "category": "hostile",
+    "max_distance": 10,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/book_open",
+        "volume": 1,
+        "weight": 10,
+        "load_on_low_memory": true,
+        "stream": true
+      }
+    ]
+  },
+  "sonidos.skeleton.book.close": {
+    "category": "hostile",
+    "max_distance": 15,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/close_book",
+        "volume": 1,
+        "weight": 10,
+        "load_on_low_memory": true,
+        "stream": true
+      }
+    ]
+  },
+  "sonidos.skeleton.book.change_pages": {
+    "category": "hostile",
+    "max_distance": 10,
+    "min_distance": null,
+    "sounds": [
+      {
+        "is3D": true,
+        "name": "sounds/king_skeleton/change_page",
+        "volume": 1,
+        "weight": 10,
+        "load_on_low_memory": true,
+        "stream": true
+      }
+    ]
+  },
+  "sonidos.skeleton.eye_explosion": {
+    "__use_legacy_max_distance": "true",
+    "category": "ambient",
+    "volume": 1.5,
+    "max_distance": null,
+    "min_distance": 100.0,
+    "sounds": [
+      "sounds/king_skeleton/eye_explosion"
+    ]
+  }
+}

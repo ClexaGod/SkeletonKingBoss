@@ -1,0 +1,47 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:attachable": {
+        "description": {
+            "identifier": "rt:necro_book_archers",
+            "materials": {
+                "default": "entity_alphatest",
+                "enchanted": "armor_enchanted"
+            },
+            "textures": {
+                "default": "textures/entity/necro_books/necro_book_archer",
+                "enchanted": "textures/misc/enchanted_item_glint"
+            },
+            "geometry": {
+                "default": "geometry.necro_book_archers"
+            },
+            "animations": {
+                "controller_spell": "controller.animation.necro_book_active",
+                "active_spell_book": "animation.necro_book_archers.firstperson_spell",
+                "firstperson": "animation.necro_book_archers.firstperson",
+                "thirdperson": "animation.necro_book_archers.thirdperson"
+            },
+            "sound_effects": {
+                "necro_book_summon": "sonidos.king_skeleton.necro_book_summon"
+            },
+            "particle_effects": {
+                "spell_book": "rt:spell_book"
+            },
+            "scripts": {
+                "pre_animation": [
+                    "variable.cooldown = query.cooldown_time_remaining('slot.weapon.mainhand');"
+                ],
+                "animate": [
+                    {
+                        "controller_spell": "context.is_first_person"
+                    },
+                    {
+                        "thirdperson": "!context.is_first_person"
+                    }
+                ]
+            },
+            "render_controllers": [
+                "controller.render.armor"
+            ]
+        }
+    }
+}

@@ -1,0 +1,52 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rt:skeleton_book",
+      "materials": {
+        "default": "snow_golem"
+      },
+      "textures": {
+        "page1": "textures/entity/king_skeleton/skeleton_book_page1",
+        "page2": "textures/entity/king_skeleton/skeleton_book_page2",
+        "page3": "textures/entity/king_skeleton/skeleton_book_page3"
+      },
+      "geometry": {
+        "default": "geometry.skeleton_book"
+      },
+      "scripts": {
+        "scale": "3",
+        "animate": [
+          "face_player",
+          "default_controller",
+          "page_controller"
+        ]
+      },
+      "animations": {
+        "face_player": "animation.face_player_torch",
+        "close_animation": "animation.skeleton_book.close",
+        "open_animation": "animation.skeleton_book.open",
+        "change_page_animation": "animation.skeleton_book.change_page",
+        "default_animation": "animation.skeleton_book.default",
+        "close_sound_animation": "animation.skeleton_book.close_sound",
+        "default_controller": "controller.animation.skeleton_book",
+        "page_controller": "controller.animation.skeleton_book_pages"
+      },
+      "render_controllers": [
+        "controller.render.skeleton_book"
+      ],
+      "sound_effects": {
+        "change_page": "sonidos.skeleton.book.change_pages",
+        "book_open": "sonidos.skeleton.book.open",
+        "close_book": "sonidos.skeleton.book.close"
+      },
+      "particle_effects": {
+        "digging": "minecraft:warden_dig"
+      },
+      "spawn_egg": {
+				"texture": "skeleton_book",
+				"texture_index": 0
+			}
+    }
+  }
+}

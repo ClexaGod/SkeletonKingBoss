@@ -1,0 +1,69 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.skeleton.troop.spawn": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "spawn": "query.is_emerging"
+            }
+          ]
+        },
+        "spawn": {
+          "animations": ["spawn_animation"],
+          "transitions": [
+            {
+              "default": "!query.is_emerging"
+            }
+          ]
+        }
+      }
+    },
+    "controller.animation.skeleton.troop.move": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "spawn": "query.ground_speed"
+            }
+          ],
+          "blend_transition": 0.5
+        },
+        "spawn": {
+          "animations": ["move_animation"],
+          "transitions": [
+            {
+              "default": "!query.ground_speed"
+            }
+          ],
+          "blend_transition": 0.5
+        }
+      }
+    },
+    "controller.animation.skeleton.troop.move_archer": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "spawn": "query.ground_speed"
+            }
+          ],
+          "blend_transition": 0.5
+        },
+        "spawn": {
+          "animations": ["move_animation"],
+          "transitions": [
+            {
+              "default": "!query.ground_speed"
+            }
+          ],
+          "blend_transition": 0.5
+        }
+      }
+    }
+  }
+}

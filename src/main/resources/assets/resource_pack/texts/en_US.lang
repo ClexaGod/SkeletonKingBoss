@@ -1,0 +1,29 @@
+entity.rt:king_skeleton.name=Skeleton King
+entity.rt:skeleton_troop.name=Skeleton Guard
+entity.rt:skeleton_troop_archer.name=Skeleton Archer Guard
+entity.rt:skeleton_cursed.name=Skeleton Cursed
+entity.rt:skeleton_ghost.name=Skeleton Ghost
+
+item.spawn_egg.entity.rt:king_skeleton.name=Spawn Skeleton King
+item.spawn_egg.entity.rt:skeleton_troop.name=Spawn Skeleton Guard
+item.spawn_egg.entity.rt:skeleton_troop_archer.name=Spawn Skeleton Archer Guard
+
+action.interact.take=Take
+item.rt:cursed_torch=Cursed Torch
+item.sk.necrobookarchers.name=Necro Book: Skeleton Archers
+item.sk.necrobooktroops.name=Necro Book: Skeleton Guards
+item.sk.necrobookhorse.name=Necro Book: Skeleton Horse
+item.sk.skeletonsword.name=Skeleton Sword
+item.sk.darkskeletonsword.name=Dark Skeleton Sword
+item.rt:purified_fire=Purified Fire
+item.spawn_egg.entity.rt:cursed_land.name=Cursed Land
+item.spawn_egg.entity.rt:skeleton_book.name=Skeleton King Book - Place on the ground.
+action.interact.use.button.book=Turn page
+
+sk:necro_books=Necro Book's
+
+cursed.torch.1=Who are you?
+cursed.torch.2=You're doing well
+cursed.torch.3=Keep feeding the torch
+cursed.torch.4=Bring on the chaos!
+cursed.torch.5=Stand ready for my arrival?

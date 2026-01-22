@@ -1,0 +1,28 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.necro_book_active": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"animations": [ "firstperson" ],
+					"blend_transition": 0.2,
+					"transitions": [
+						{
+							"active_book": "query.is_using_item && variable.cooldown >= 3.9"
+						}
+					]
+				},
+				"active_book": {
+					"animations": [ "active_spell_book" ],
+					"blend_transition": 0.8,
+					"transitions": [
+						{
+							"default": "!query.is_using_item && query.all_animations_finished"
+						}
+					]
+				}
+			}
+		}
+	}
+}

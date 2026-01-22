@@ -1,0 +1,58 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.shadow_ghost_c",
+				"texture_width": 64,
+				"texture_height": 32,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 4,
+				"visible_bounds_offset": [0, 1, 0]
+			},
+			"bones": [
+				{
+					"name": "skeleton_troop",
+					"pivot": [0, 10, 0]
+				},
+				{
+					"name": "complete",
+					"parent": "skeleton_troop",
+					"pivot": [0, 6, 0]
+				},
+				{
+					"name": "body",
+					"parent": "complete",
+					"pivot": [0, 13.75, 0],
+					"cubes": [
+						{"origin": [-3.5, 4.5, -2.5], "size": [7, 10, 5], "uv": [20, -1]}
+					]
+				},
+				{
+					"name": "hombro1",
+					"parent": "body",
+					"pivot": [-3, 13.75, 0],
+					"cubes": [
+						{"origin": [-5.5, 3.25, -2.5], "size": [3, 11, 5], "pivot": [-3, 14, -0.5], "rotation": [0, 0, 5], "uv": [0, 16]}
+					]
+				},
+				{
+					"name": "hombro2",
+					"parent": "body",
+					"pivot": [3, 13.75, 0],
+					"cubes": [
+						{"origin": [2.5, 3.25, -2.5], "size": [3, 11, 5], "pivot": [3, 14, 0], "rotation": [0, 0, -5], "uv": [-2, 17]}
+					]
+				},
+				{
+					"name": "head",
+					"parent": "complete",
+					"pivot": [0, 14, 0],
+					"cubes": [
+						{"origin": [-4.5, 13.5, -4.5], "size": [9, 9, 9], "uv": [28, 14]}
+					]
+				}
+			]
+		}
+	]
+}

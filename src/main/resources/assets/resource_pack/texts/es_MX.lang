@@ -1,0 +1,28 @@
+entity.rt:king_skeleton.name=Rey Esqueleto
+entity.rt:skeleton_troop.name=Guardia Esqueleto
+entity.rt:skeleton_troop_archer.name=Guardia Esqueleto Arquero
+entity.rt:skeleton_cursed.name=Esqueleto Maldito
+entity.rt:skeleton_ghost.name=Esqueleto Fantasma
+
+item.spawn_egg.entity.rt:king_skeleton.name=Generador del Rey Esquleto
+item.spawn_egg.entity.rt:skeleton_troop.name=Generador de Guardia Esqueleto
+item.spawn_egg.entity.rt:skeleton_troop_archer.name=Generador de Guardia Esqueleto Arquero
+
+action.interact.take=Tomar
+item.rt:cursed_torch=Antorcha Maldita
+item.sk.necrobookarchers.name=Libro Nigromante: Esqueletos Arqueros
+item.sk.necrobooktroops.name=Necro Book: Esqueletos Guardias
+item.sk.skeletonsword.name=Espada Esqueleto
+item.sk.darkskeletonsword.name=Espada Esqueleto Oscura
+item.rt:purified_fire=Fuego Purificado
+item.spawn_egg.entity.rt:cursed_land.name=Tierra Embrujada
+item.spawn_egg.entity.rt:skeleton_book.name=Libro del Rey Esqueleto - Coloca en el suelo.
+action.interact.use.button.book=Cambiar pagina
+
+sk:necro_books=Libros Nigromantes
+
+cursed.torch.1=¿Quién eres?
+cursed.torch.2=Lo estás haciendo bien
+cursed.torch.3=Sigue alimentando la antorcha
+cursed.torch.4=¡Que venga el caos!
+cursed.torch.5=¿Estás preparado para mi llegada?

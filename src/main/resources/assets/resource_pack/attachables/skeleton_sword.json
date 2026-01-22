@@ -1,0 +1,36 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:attachable": {
+        "description": {
+            "identifier": "rt:skeleton_sword",
+            "materials": {
+                "default": "entity_alphatest",
+                "enchanted": "armor_enchanted"
+            },
+            "textures": {
+                "default": "textures/entity/king_skeleton/king_skeleton",
+                "enchanted": "textures/misc/enchanted_item_glint"
+            },
+            "geometry": {
+                "default": "geometry.sword.skeleton"
+            },
+            "animations": {
+                "firstperson": "animation.sword.skeleton.firstperson",
+                "thirdperson": "animation.sword.skeleton.thirdperson"
+            },
+            "scripts": {
+                "animate": [
+                    {
+                        "firstperson": "context.is_first_person"
+                    },
+                    {
+                        "thirdperson": "!context.is_first_person"
+                    }
+                ]
+            },
+            "render_controllers": [
+                "controller.render.armor"
+            ]
+        }
+    }
+}

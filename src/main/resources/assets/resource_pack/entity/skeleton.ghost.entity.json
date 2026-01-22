@@ -1,0 +1,51 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rt:skeleton_ghost",
+      "materials": {
+        "default": "entity_beam_additive"
+      },
+      "textures": {
+        "default": "textures/entity/king_skeleton/skeleton_ghost",
+        "default2": "textures/entity/king_skeleton/skeleton_ghost_fase2",
+        "default3": "textures/entity/king_skeleton/skeleton_ghost_fase3"
+      },
+      "geometry": {
+        "default": "geometry.skeleton_troop"
+      },
+      "scripts": {
+        "scale": "1",
+        "animate": [
+          "spawn_controller",
+          "move_controller",
+          "default_animation",
+          "look_at_target"
+        ]
+      },
+      "animations": {
+        "spawn_controller": "controller.animation.skeleton.troop.spawn",
+        "move_controller": "controller.animation.skeleton.troop.move",
+
+        "look_at_target": "animation.warden.look_at_target.default",
+        "move_animation": "animation.skeleton_troop.move",
+        "default_animation": "animation.skeleton_troop.default",
+        "spawn_animation": "animation.skeleton_troop.spawn",
+        "ataque_animation": "animation.skeleton_troop.ataque"
+      },
+      "render_controllers": [
+        "controller.render.arrays"
+      ],
+      "sound_effects": {
+        "digging_troop": "sonidos.king_skeleton.digging_troop"
+      },
+      "particle_effects": {
+        "digging": "rt:skeleton_emerge"
+      },
+      "spawn_egg": {
+        "base_color": "#ebcfb4",
+        "overlay_color": "#8c6d69"
+      }
+    }
+  }
+}

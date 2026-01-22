@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rt:h2_part",
+      "materials": {
+        "default": "skeleton"
+      },
+      "textures": {
+        "default": "textures/entity/king_skeleton/dark_king_skeleton"
+      },
+      "geometry": {
+        "default": "geometry.h2.skeleton"
+      },
+      "scripts": {
+        "scale": "2",
+        "pre_animation": [
+          "variable.rotation = query.property('rt:degrees_rotation');"
+        ],
+        "animate": [
+          "rotation_animation"
+        ]
+      },
+      "animations": {
+        "rotation_animation": "animation.skeleton.rotation"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

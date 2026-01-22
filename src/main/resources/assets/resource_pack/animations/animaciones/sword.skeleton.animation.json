@@ -1,0 +1,26 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.sword.skeleton.thirdperson": {
+			"loop": true,
+			"bones": {
+				"rightItem": {
+					"position": [0, 0, 0]
+				},
+				"total": {
+					"rotation": [90, 0, -90],
+					"position": [0, -4, -4]
+				}
+			}
+		},
+		"animation.sword.skeleton.firstperson": {
+			"loop": true,
+			"bones": {
+				"total": {
+					"rotation": [6.35912, 7.22731, -147.46249],
+					"position": [0, -2, 0]
+				}
+			}
+		}
+	}
+}

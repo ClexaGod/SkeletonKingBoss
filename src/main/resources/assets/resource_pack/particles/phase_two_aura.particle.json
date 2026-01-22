@@ -1,0 +1,58 @@
+{
+	"format_version": "1.10.0",
+	"particle_effect": {
+		"description": {
+			"identifier": "rt:aura_phase_two",
+			"basic_render_parameters": {
+				"material": "particles_blend",
+				"texture": "textures/particles/cursed_flame"
+			}
+		},
+		"events": {
+			"event": {}
+		},
+		"components": {
+			"minecraft:emitter_rate_steady": {
+				"spawn_rate": 20,
+				"max_particles": 100
+			},
+			"minecraft:emitter_lifetime_once": {
+				"active_time": 10
+			},
+			"minecraft:emitter_lifetime_events": {
+				"creation_event": "event"
+			},
+			"minecraft:emitter_shape_box": {
+				"half_dimensions": [4, 4, 4],
+				"surface_only": true,
+				"direction": ["math.random(-12,12)", "math.random(12,24)", "math.random(-12,12)"]
+			},
+			"minecraft:particle_lifetime_expression": {
+				"max_lifetime": "math.clamp(variable.particle_random_1*2,1.6,3)"
+			},
+			"minecraft:particle_initial_speed": "math.random(4,8)",
+			"minecraft:particle_motion_dynamic": {
+				"linear_drag_coefficient": 2
+			},
+			"minecraft:particle_appearance_billboard": {
+				"size": [0.2, 0.2],
+				"facing_camera_mode": "rotate_xyz",
+				"uv": {
+					"texture_width": 16,
+					"texture_height": 16,
+					"uv": [0, 0],
+					"uv_size": [16, 16]
+				}
+			},
+			"minecraft:particle_appearance_tinting": {
+				"color": {
+					"interpolant": "v.particle_age / v.particle_lifetime",
+					"gradient": {
+						"0.0": "#FFFFFFFF",
+						"1.0": "#00000000"
+					}
+				}
+			}
+		}
+	}
+}

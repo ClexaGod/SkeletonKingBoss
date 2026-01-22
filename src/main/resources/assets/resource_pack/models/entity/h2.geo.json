@@ -1,0 +1,61 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.h2.skeleton",
+				"texture_width": 128,
+				"texture_height": 64,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 7,
+				"visible_bounds_offset": [0, 1.5, 0]
+			},
+			"bones": [
+				{
+					"name": "rotation",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "homb2",
+					"parent": "rotation",
+					"pivot": [1.75, 2.75, -4],
+					"rotation": [90, -22.5, 0],
+					"cubes": [
+						{"origin": [-0.75, -0.25, -6.5], "size": [6, 6, 6], "uv": [104, 40]}
+					]
+				},
+				{
+					"name": "leftArm",
+					"parent": "homb2",
+					"pivot": [3, 1.75, -4],
+					"cubes": [
+						{"origin": [2, -7.25, -5.5], "size": [2, 3, 2], "pivot": [2.5, -5.25, -4], "rotation": [0, -45, -90], "uv": [62, 21]},
+						{"origin": [2, -4.25, -5], "size": [2, 7, 2], "uv": [62, 21], "mirror": true}
+					]
+				},
+				{
+					"name": "anteArm",
+					"parent": "leftArm",
+					"pivot": [3, -4.25, -4],
+					"rotation": [-12.5, 0, 0],
+					"cubes": [
+						{
+							"origin": [2, -12.25, -5.5],
+							"size": [2, 3, 3],
+							"uv": {
+								"north": {"uv": [50, 30], "uv_size": [-2, 3]},
+								"east": {"uv": [53, 30], "uv_size": [-3, 3]},
+								"south": {"uv": [55, 30], "uv_size": [-2, 3]},
+								"west": {"uv": [48, 30], "uv_size": [-3, 3]},
+								"up": {"uv": [50, 27], "uv_size": [-2, 3]},
+								"down": {"uv": [52, 30], "uv_size": [-2, -3]}
+							}
+						},
+						{"origin": [1.5, -9.25, -5.5], "size": [3, 3, 3], "uv": [52, 30], "mirror": true},
+						{"origin": [2, -9.25, -5], "size": [2, 5, 2], "uv": [54, 21], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

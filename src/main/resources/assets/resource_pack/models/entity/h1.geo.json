@@ -1,0 +1,72 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.h1.skeleton",
+				"texture_width": 128,
+				"texture_height": 64,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 7,
+				"visible_bounds_offset": [0, 1.5, 0]
+			},
+			"bones": [
+				{
+					"name": "rotation",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "homb1",
+					"parent": "rotation",
+					"pivot": [1.75, 1.75, 4],
+					"rotation": [-45, 0, 90],
+					"cubes": [
+						{
+							"origin": [-2.25, -1.25, 1.5],
+							"size": [6, 6, 6],
+							"uv": {
+								"north": {"uv": [116, 46], "uv_size": [-6, 6]},
+								"east": {"uv": [122, 46], "uv_size": [-6, 6]},
+								"south": {"uv": [128, 46], "uv_size": [-6, 6]},
+								"west": {"uv": [110, 46], "uv_size": [-6, 6]},
+								"up": {"uv": [116, 40], "uv_size": [-6, 6]},
+								"down": {"uv": [122, 46], "uv_size": [-6, -6]}
+							}
+						}
+					]
+				},
+				{
+					"name": "rightArm",
+					"parent": "homb1",
+					"pivot": [0, 0.75, 4],
+					"cubes": [
+						{"origin": [-1, -5.25, 3], "size": [2, 7, 2], "uv": [62, 21]},
+						{"origin": [-1, -8.25, 2.5], "size": [2, 3, 2], "pivot": [-0.5, -6.25, 4], "rotation": [0, -45, -90], "uv": [62, 21]}
+					]
+				},
+				{
+					"name": "anteArm2",
+					"parent": "rightArm",
+					"pivot": [0, -5.25, 4],
+					"rotation": [-66.21227, -18.42031, -7.92945],
+					"cubes": [
+						{"origin": [-1, -10.25, 3], "size": [2, 5, 2], "uv": [54, 21], "mirror": true},
+						{"origin": [-1.5, -10.25, 2.5], "size": [3, 3, 3], "uv": [52, 30], "mirror": true},
+						{
+							"origin": [-1, -13.25, 2.5],
+							"size": [2, 3, 3],
+							"uv": {
+								"north": {"uv": [48, 30], "uv_size": [2, 3]},
+								"east": {"uv": [48, 30], "uv_size": [-3, 3]},
+								"south": {"uv": [53, 30], "uv_size": [2, 3]},
+								"west": {"uv": [53, 30], "uv_size": [-3, 3]},
+								"up": {"uv": [50, 27], "uv_size": [-2, 3]},
+								"down": {"uv": [52, 30], "uv_size": [-2, -3]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

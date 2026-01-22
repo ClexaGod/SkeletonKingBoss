@@ -1,0 +1,26 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.eye_skeleton.particles": {
+			"loop": true,
+			"animation_length": 0.6,
+			"particle_effects": {
+				"0.0": {
+					"effect": "rt_eye_particle"
+				},
+				"0.01": {
+					"effect": "rt_eye_smoke_particle"
+				}
+			}
+		},
+		"animation.eye_skeleton_smoke.particles": {
+			"loop": true,
+			"animation_length": 0.3,
+			"particle_effects": {
+				"0.0": {
+					"effect": "rt_eye_smoke2_particle"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rt:prepare_king_skeleton",
+      "scripts": {
+        "scale": "2",
+        "animate": [
+          "bats_animation"
+        ]
+      },
+      "animations": {
+        "bats_animation": "animation.king.skeleton.bats"
+      },
+      "sound_effects": {
+        "bats": "sonidos.king_skeleton.bats"
+      },
+      "particle_effects": {
+        "vortex": "rt:vortex"
+      }
+    }
+  }
+}

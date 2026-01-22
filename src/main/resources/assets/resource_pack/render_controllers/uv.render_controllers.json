@@ -1,0 +1,31 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.player.uv": {
+      "geometry": "Geometry.default",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["Texture.default"],
+      "ignore_lighting": true,
+      "uv_anim": {
+        "offset": [ 0.0, "math.mod(math.floor(query.life_time * 5),8) / 8" ],
+        "scale": [ 1.0, "1 / 8" ]
+      }
+    },
+    "controller.render.taking_anim": {
+      "geometry": "Geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "Texture.default" ],
+      "overlay_color": {
+          "r": "(Math.sin(query.life_time * 500.0) + 1.0) * 0.5",
+          "g": "(Math.sin(query.life_time * 500.0) + 1.0) * 0.5",
+          "b": "(Math.sin(query.life_time * 500.0) + 1.0) * 0.5",
+          "a": "0.5"
+      },
+      "ignore_lighting": true,
+      "uv_anim": {
+          "offset": [ "variable.u", "variable.v" ],
+          "scale": [ 1.0, 1.0 ]
+      }
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+   "block_sounds": {},
+   "entity_sounds": {
+      "defaults": {},
+      "entities": {
+         "rt:king_skeleton": {
+            "events": {
+               "ambient": {
+                  "sound": "mob.skeleton.say",
+                  "volume": 1.70
+               },
+               "death": "",
+               "hurt": {
+                  "sound": "mob.skeleton.hurt",
+                  "volume": 10,
+                  "pitch": 0.7
+               }
+            },
+            "pitch": [
+               0.80,
+               1.20
+            ],
+            "volume": 1
+         },
+         "rt:skeleton_troop": {
+            "events": {
+               "ambient": {
+                  "sound": "mob.skeleton.say",
+                  "volume": 1.70
+               },
+               "death": {
+                  "sound": "mob.skeleton.death",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "hurt": {
+                  "sound": "mob.skeleton.hurt",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "step": {
+                  "pitch": 1.8,
+                  "sound": "mob.skeleton.step",
+                  "volume": 20
+               }
+            },
+            "pitch": [
+               0.80,
+               1.20
+            ],
+            "volume": 1
+         },
+         "rt:skeleton_troop_archer": {
+            "events": {
+               "ambient": {
+                  "sound": "mob.skeleton.say",
+                  "volume": 1.70
+               },
+               "death": {
+                  "sound": "mob.skeleton.death",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "hurt": {
+                  "sound": "mob.skeleton.hurt",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "step": {
+                  "pitch": 1.8,
+                  "sound": "mob.skeleton.step",
+                  "volume": 20
+               }
+            },
+            "pitch": [
+               0.80,
+               1.20
+            ],
+            "volume": 1
+         },
+         "rt:skeleton_ghost": {
+            "events": {
+               "ambient": {
+                  "sound": "mob.skeleton.say",
+                  "volume": 1.70
+               },
+               "death": {
+                  "sound": "mob.skeleton.death",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "hurt": {
+                  "sound": "mob.skeleton.hurt",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "step": {
+                  "pitch": 1.8,
+                  "sound": "mob.skeleton.step",
+                  "volume": 20
+               }
+            },
+            "pitch": [
+               0.80,
+               1.20
+            ],
+            "volume": 1
+         },
+         "rt:skeleton_friend": {
+            "events": {
+               "ambient": {
+                  "sound": "mob.skeleton.say",
+                  "volume": 1.70
+               },
+               "death": {
+                  "sound": "mob.skeleton.death",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "hurt": {
+                  "sound": "mob.skeleton.hurt",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "step": {
+                  "pitch": 1.8,
+                  "sound": "mob.skeleton.step",
+                  "volume": 20
+               }
+            },
+            "pitch": [
+               0.80,
+               1.20
+            ],
+            "volume": 1
+         },
+         "rt:skeleton_friend_archer": {
+            "events": {
+               "ambient": {
+                  "sound": "mob.skeleton.say",
+                  "volume": 1.70
+               },
+               "death": {
+                  "sound": "mob.skeleton.death",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "hurt": {
+                  "sound": "mob.skeleton.hurt",
+                  "volume": 10,
+                  "pitch": 1.7
+               },
+               "step": {
+                  "pitch": 1.8,
+                  "sound": "mob.skeleton.step",
+                  "volume": 20
+               }
+            },
+            "pitch": [
+               0.80,
+               1.20
+            ],
+            "volume": 1
+         },
+         "rt:skeleton_horse": {
+            "events": {
+               "add.chest": {
+                  "pitch": [
+                     0.80,
+                     1.20
+                  ],
+                  "sound": "mob.horse.armor",
+                  "volume": 1.0
+               },
+               "ambient": "mob.horse.skeleton.idle",
+               "armor": {
+                  "pitch": 1.0,
+                  "sound": "mob.horse.armor",
+                  "volume": 0.60
+               },
+               "breathe": {
+                  "pitch": 1.0,
+                  "sound": "mob.horse.breathe",
+                  "volume": 0.70
+               },
+               "death": "mob.horse.skeleton.death",
+               "hurt": "mob.horse.skeleton.hit",
+               "jump": {
+                  "pitch": 1.0,
+                  "sound": "mob.horse.jump",
+                  "volume": 0.40
+               },
+               "land": {
+                  "pitch": 1.0,
+                  "sound": "mob.horse.land",
+                  "volume": 0.40
+               },
+               "saddle": {
+                  "pitch": 1.0,
+                  "sound": "mob.horse.leather",
+                  "volume": 0.60
+               }
+            },
+            "pitch": [
+               0.80,
+               1.20
+            ],
+            "variants": {
+               "key": null
+            },
+            "volume": 0.80
+         },
+         "rt:skeleton_cursed": {
+            "events": {
+               "ambient": "mob.allay.idle",
+               "hurt": "mob.allay.hurt"
+            },
+            "pitch": [
+               0.80,
+               1.20
+            ],
+            "volume": 1
+         }
+      }
+   },
+   "interactive_sounds": {
+      "entities": null,
+      "entity_sounds": {
+         "entities": {
+            "rt:skeleton_horse": {
+               "events": {
+                  "gallop": {
+                     "default": "mob.horse.gallop"
+                  },
+                  "heavy.step": {
+                     "default": "mob.horse.wood"
+                  },
+                  "step": {
+                     "default": "mob.horse.soft",
+                     "wood": "mob.horse.wood"
+                  }
+               },
+               "pitch": [
+                  0.90,
+                  1.10
+               ],
+               "volume": 0.450
+            }
+         }
+      }
+   }
+}

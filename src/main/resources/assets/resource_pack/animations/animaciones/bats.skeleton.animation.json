@@ -1,0 +1,25 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.king.skeleton.bats": {
+			"loop": true,
+			"animation_length": 3,
+			"particle_effects": {
+				"0.0": {
+					"effect": "vortex"
+				},
+				"1.5": {
+					"effect": "vortex"
+				},
+				"3": {
+					"effect": "vortex"
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "bats"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,89 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.sword.skeleton",
+				"texture_width": 128,
+				"texture_height": 64,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 7,
+				"visible_bounds_offset": [0, 1.5, 0]
+			},
+			"bones": [
+				{
+					"name": "bone_sword",
+					"pivot": [-8, 14, -5.5],
+					"rotation": [90, 0, -90]
+				},
+				{
+					"name": "rightItem",
+					"parent": "bone_sword",
+					"pivot": [-7.99955, 8.4, -5.48]
+				},
+				{
+					"name": "total",
+					"parent": "rightItem",
+					"pivot": [-8, 10.75, -5.5],
+					"cubes": [
+						{"origin": [-9, 6.25, -6], "size": [2, 4, 1], "uv": [21, 52]},
+						{"origin": [-8.70576, 30.03787, -5.75], "size": [2.125, 2.125, 0.5], "pivot": [-8, 30.75, -5.5], "rotation": [0, 0, -45], "uv": [0, 35]},
+						{"origin": [-9.5, 16.25, -5.75], "size": [1, 15, 0.5], "uv": [2, 37]},
+						{"origin": [-8.5, 16.25, -5.525], "size": [1, 1, 0.25], "uv": [3, 38]},
+						{"origin": [-7.5, 16.25, -5.75], "size": [1, 15, 0.5], "uv": [2, 37]},
+						{"origin": [-8.5, 16.25, -5.525], "size": [1, 1, 0.25], "uv": [3, 38]},
+						{
+							"origin": [-8.5, 11.25, -5.75],
+							"size": [1, 20, 0.5],
+							"uv": {
+								"north": {"uv": [1, 37], "uv_size": [1, 20]},
+								"east": {"uv": [0, 37], "uv_size": [0, 20]},
+								"south": {"uv": [4, 37], "uv_size": [1, 20]},
+								"west": {"uv": [1, 37], "uv_size": [0, 20]},
+								"up": {"uv": [0, 37], "uv_size": [1, 0]},
+								"down": {"uv": [1, 37], "uv_size": [1, 0]}
+							}
+						},
+						{
+							"origin": [-9.5, 3.25, -7],
+							"size": [3, 3, 3],
+							"uv": {
+								"north": {"uv": [7, 57], "uv_size": [7, 7]},
+								"east": {"uv": [0, 57], "uv_size": [7, 7]},
+								"south": {"uv": [21, 57], "uv_size": [7, 7]},
+								"west": {"uv": [14, 57], "uv_size": [7, 7]},
+								"up": {"uv": [7, 50], "uv_size": [7, 7]},
+								"down": {"uv": [14, 57], "uv_size": [7, -7]}
+							}
+						},
+						{"origin": [-9.5, 11.25, -5.75], "size": [1, 5, 0.5], "uv": [2, 52]},
+						{"origin": [-7.5, 11.25, -5.75], "size": [1, 5, 0.5], "uv": [2, 52]}
+					]
+				},
+				{
+					"name": "mira2",
+					"parent": "total",
+					"pivot": [-8, 10.75, -5.5],
+					"cubes": [
+						{"origin": [-11, 10.25, -6.5], "size": [6, 1, 2], "uv": [6, 47]}
+					]
+				},
+				{
+					"name": "mira",
+					"parent": "total",
+					"pivot": [-7.9955, 31.25, -5.5]
+				},
+				{
+					"name": "arco2",
+					"parent": "total",
+					"pivot": [-9, 30.75, -5.5]
+				},
+				{
+					"name": "arco1",
+					"parent": "total",
+					"pivot": [-7, 30.75, -5.5]
+				}
+			]
+		}
+	]
+}

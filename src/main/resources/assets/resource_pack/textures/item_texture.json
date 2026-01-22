@@ -1,0 +1,42 @@
+{
+   "resource_pack_name": "Epic Skeleton Boss",
+   "texture_name": "atlas.items",
+   "texture_data": {
+      "skeleton_sword": {
+         "textures": "textures/items/skeleton_sword"
+      },
+      "cursed_torch": {
+         "textures": "textures/items/cursed_torch"
+      },
+      "cursed_land": {
+         "textures": "textures/items/cursed_land"
+      },
+      "skeleton_book": {
+         "textures": "textures/items/skeleton_book"
+      },
+      "purified_fire": {
+         "textures": "textures/items/purified_fire"
+      },
+      "skeleton_king_egg": {
+         "textures": "textures/eggs/spawn_egg_skeleton_king"
+      },
+      "skeleton_guard_egg": {
+         "textures": "textures/eggs/spawn_egg_skeleton_guard"
+      },
+      "skeleton_guard_archer_egg": {
+         "textures": "textures/eggs/spawn_egg_skeleton_guard_archer"
+      },
+      "necro_book_archer": {
+         "textures": "textures/items/necro_book_archers"
+      },
+      "necro_book_troops": {
+         "textures": "textures/items/necro_book_troops"
+      },
+      "dark_skeleton_sword": {
+         "textures": "textures/items/dark_skeleton_sword"
+      },
+      "necro_book_skeleton_horse": {
+         "textures": "textures/items/necro_book_horse"
+      }
+   }
+}

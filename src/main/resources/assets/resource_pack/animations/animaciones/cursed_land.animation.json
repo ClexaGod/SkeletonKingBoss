@@ -1,0 +1,1688 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.cursed_land.fly": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"body": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.0417": [0, -0.01023, 0],
+						"0.0833": [0, -0.03576, 0],
+						"0.125": [0, -0.07648, 0],
+						"0.1667": [0, -0.13224, 0],
+						"0.2083": [0, -0.20252, 0],
+						"0.25": [0, -0.28663, 0],
+						"0.2917": [0, -0.38358, 0],
+						"0.5833": [0, -1.27343, 0],
+						"0.7083": [0, -1.63501, 0],
+						"0.75": [0, -1.73444, 0],
+						"0.7917": [0, -1.82, 0],
+						"0.8333": [0, -1.89025, 0],
+						"0.875": [0, -1.94401, 0],
+						"0.9167": [0, -1.98052, 0],
+						"0.9583": [0, -1.99925, 0],
+						"1.0": [0, -2, 0],
+						"1.0417": [0, -1.98345, 0],
+						"1.0833": [0, -1.95107, 0],
+						"1.125": [0, -1.90374, 0],
+						"1.1667": [0, -1.84241, 0],
+						"1.2083": [0, -1.76817, 0],
+						"1.25": [0, -1.68221, 0],
+						"1.5833": [0, -0.7464, 0],
+						"1.75": [0, -0.29517, 0],
+						"1.7917": [0, -0.20554, 0],
+						"1.8333": [0, -0.12933, 0],
+						"1.875": [0, -0.06865, 0],
+						"1.9167": [0, -0.02557, 0],
+						"1.9583": [0, -0.00204, 0],
+						"2.0": [0, 0, 0],
+						"2.0417": [0, -0.01023, 0],
+						"2.0833": [0, -0.03576, 0],
+						"2.125": [0, -0.07648, 0],
+						"2.1667": [0, -0.13224, 0],
+						"2.2083": [0, -0.20252, 0],
+						"2.25": [0, -0.28663, 0],
+						"2.2917": [0, -0.38358, 0],
+						"2.5833": [0, -1.27343, 0],
+						"2.7083": [0, -1.63501, 0],
+						"2.75": [0, -1.73444, 0],
+						"2.7917": [0, -1.82, 0],
+						"2.8333": [0, -1.89025, 0],
+						"2.875": [0, -1.94401, 0],
+						"2.9167": [0, -1.98052, 0],
+						"2.9583": [0, -1.99925, 0],
+						"3.0": [0, -2, 0],
+						"3.0417": [0, -1.98345, 0],
+						"3.0833": [0, -1.95107, 0],
+						"3.125": [0, -1.90374, 0],
+						"3.1667": [0, -1.84241, 0],
+						"3.2083": [0, -1.76817, 0],
+						"3.25": [0, -1.68221, 0],
+						"3.5833": [0, -0.7464, 0],
+						"3.75": [0, -0.29517, 0],
+						"3.7917": [0, -0.20554, 0],
+						"3.8333": [0, -0.12933, 0],
+						"3.875": [0, -0.06865, 0],
+						"3.9167": [0, -0.02557, 0],
+						"3.9583": [0, -0.00204, 0],
+						"4.0": [0, 0, 0]
+					}
+				},
+				"flames": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.0": [0, 180, 0],
+						"4.0": [0, 360, 0]
+					}
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				}
+			}
+		},
+		"animation.cursed_land.fly2": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"body": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.0417": [0, -0.01023, 0],
+						"0.0833": [0, -0.03576, 0],
+						"0.125": [0, -0.07648, 0],
+						"0.1667": [0, -0.13224, 0],
+						"0.2083": [0, -0.20252, 0],
+						"0.25": [0, -0.28663, 0],
+						"0.2917": [0, -0.38358, 0],
+						"0.5833": [0, -1.27343, 0],
+						"0.7083": [0, -1.63501, 0],
+						"0.75": [0, -1.73444, 0],
+						"0.7917": [0, -1.82, 0],
+						"0.8333": [0, -1.89025, 0],
+						"0.875": [0, -1.94401, 0],
+						"0.9167": [0, -1.98052, 0],
+						"0.9583": [0, -1.99925, 0],
+						"1.0": [0, -2, 0],
+						"1.0417": [0, -1.98345, 0],
+						"1.0833": [0, -1.95107, 0],
+						"1.125": [0, -1.90374, 0],
+						"1.1667": [0, -1.84241, 0],
+						"1.2083": [0, -1.76817, 0],
+						"1.25": [0, -1.68221, 0],
+						"1.5833": [0, -0.7464, 0],
+						"1.75": [0, -0.29517, 0],
+						"1.7917": [0, -0.20554, 0],
+						"1.8333": [0, -0.12933, 0],
+						"1.875": [0, -0.06865, 0],
+						"1.9167": [0, -0.02557, 0],
+						"1.9583": [0, -0.00204, 0],
+						"2.0": [0, 0, 0],
+						"2.0417": [0, -0.01023, 0],
+						"2.0833": [0, -0.03576, 0],
+						"2.125": [0, -0.07648, 0],
+						"2.1667": [0, -0.13224, 0],
+						"2.2083": [0, -0.20252, 0],
+						"2.25": [0, -0.28663, 0],
+						"2.2917": [0, -0.38358, 0],
+						"2.5833": [0, -1.27343, 0],
+						"2.7083": [0, -1.63501, 0],
+						"2.75": [0, -1.73444, 0],
+						"2.7917": [0, -1.82, 0],
+						"2.8333": [0, -1.89025, 0],
+						"2.875": [0, -1.94401, 0],
+						"2.9167": [0, -1.98052, 0],
+						"2.9583": [0, -1.99925, 0],
+						"3.0": [0, -2, 0],
+						"3.0417": [0, -1.98345, 0],
+						"3.0833": [0, -1.95107, 0],
+						"3.125": [0, -1.90374, 0],
+						"3.1667": [0, -1.84241, 0],
+						"3.2083": [0, -1.76817, 0],
+						"3.25": [0, -1.68221, 0],
+						"3.5833": [0, -0.7464, 0],
+						"3.75": [0, -0.29517, 0],
+						"3.7917": [0, -0.20554, 0],
+						"3.8333": [0, -0.12933, 0],
+						"3.875": [0, -0.06865, 0],
+						"3.9167": [0, -0.02557, 0],
+						"3.9583": [0, -0.00204, 0],
+						"4.0": [0, 0, 0]
+					}
+				},
+				"flames": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.0": [0, 180, 0],
+						"4.0": [0, 360, 0]
+					}
+				}
+			},
+			"particle_effects": {
+				"0.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				}
+			}
+		},
+		"animation.cursed_land.fly3": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"body": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.0417": [0, -0.01023, 0],
+						"0.0833": [0, -0.03576, 0],
+						"0.125": [0, -0.07648, 0],
+						"0.1667": [0, -0.13224, 0],
+						"0.2083": [0, -0.20252, 0],
+						"0.25": [0, -0.28663, 0],
+						"0.2917": [0, -0.38358, 0],
+						"0.5833": [0, -1.27343, 0],
+						"0.7083": [0, -1.63501, 0],
+						"0.75": [0, -1.73444, 0],
+						"0.7917": [0, -1.82, 0],
+						"0.8333": [0, -1.89025, 0],
+						"0.875": [0, -1.94401, 0],
+						"0.9167": [0, -1.98052, 0],
+						"0.9583": [0, -1.99925, 0],
+						"1.0": [0, -2, 0],
+						"1.0417": [0, -1.98345, 0],
+						"1.0833": [0, -1.95107, 0],
+						"1.125": [0, -1.90374, 0],
+						"1.1667": [0, -1.84241, 0],
+						"1.2083": [0, -1.76817, 0],
+						"1.25": [0, -1.68221, 0],
+						"1.5833": [0, -0.7464, 0],
+						"1.75": [0, -0.29517, 0],
+						"1.7917": [0, -0.20554, 0],
+						"1.8333": [0, -0.12933, 0],
+						"1.875": [0, -0.06865, 0],
+						"1.9167": [0, -0.02557, 0],
+						"1.9583": [0, -0.00204, 0],
+						"2.0": [0, 0, 0],
+						"2.0417": [0, -0.01023, 0],
+						"2.0833": [0, -0.03576, 0],
+						"2.125": [0, -0.07648, 0],
+						"2.1667": [0, -0.13224, 0],
+						"2.2083": [0, -0.20252, 0],
+						"2.25": [0, -0.28663, 0],
+						"2.2917": [0, -0.38358, 0],
+						"2.5833": [0, -1.27343, 0],
+						"2.7083": [0, -1.63501, 0],
+						"2.75": [0, -1.73444, 0],
+						"2.7917": [0, -1.82, 0],
+						"2.8333": [0, -1.89025, 0],
+						"2.875": [0, -1.94401, 0],
+						"2.9167": [0, -1.98052, 0],
+						"2.9583": [0, -1.99925, 0],
+						"3.0": [0, -2, 0],
+						"3.0417": [0, -1.98345, 0],
+						"3.0833": [0, -1.95107, 0],
+						"3.125": [0, -1.90374, 0],
+						"3.1667": [0, -1.84241, 0],
+						"3.2083": [0, -1.76817, 0],
+						"3.25": [0, -1.68221, 0],
+						"3.5833": [0, -0.7464, 0],
+						"3.75": [0, -0.29517, 0],
+						"3.7917": [0, -0.20554, 0],
+						"3.8333": [0, -0.12933, 0],
+						"3.875": [0, -0.06865, 0],
+						"3.9167": [0, -0.02557, 0],
+						"3.9583": [0, -0.00204, 0],
+						"4.0": [0, 0, 0]
+					}
+				},
+				"flames": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.0": [0, 180, 0],
+						"4.0": [0, 360, 0]
+					}
+				}
+			},
+			"particle_effects": {
+				"0.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				}
+			}
+		},
+		"animation.cursed_land.fly4": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"body": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.0417": [0, -0.01023, 0],
+						"0.0833": [0, -0.03576, 0],
+						"0.125": [0, -0.07648, 0],
+						"0.1667": [0, -0.13224, 0],
+						"0.2083": [0, -0.20252, 0],
+						"0.25": [0, -0.28663, 0],
+						"0.2917": [0, -0.38358, 0],
+						"0.5833": [0, -1.27343, 0],
+						"0.7083": [0, -1.63501, 0],
+						"0.75": [0, -1.73444, 0],
+						"0.7917": [0, -1.82, 0],
+						"0.8333": [0, -1.89025, 0],
+						"0.875": [0, -1.94401, 0],
+						"0.9167": [0, -1.98052, 0],
+						"0.9583": [0, -1.99925, 0],
+						"1.0": [0, -2, 0],
+						"1.0417": [0, -1.98345, 0],
+						"1.0833": [0, -1.95107, 0],
+						"1.125": [0, -1.90374, 0],
+						"1.1667": [0, -1.84241, 0],
+						"1.2083": [0, -1.76817, 0],
+						"1.25": [0, -1.68221, 0],
+						"1.5833": [0, -0.7464, 0],
+						"1.75": [0, -0.29517, 0],
+						"1.7917": [0, -0.20554, 0],
+						"1.8333": [0, -0.12933, 0],
+						"1.875": [0, -0.06865, 0],
+						"1.9167": [0, -0.02557, 0],
+						"1.9583": [0, -0.00204, 0],
+						"2.0": [0, 0, 0],
+						"2.0417": [0, -0.01023, 0],
+						"2.0833": [0, -0.03576, 0],
+						"2.125": [0, -0.07648, 0],
+						"2.1667": [0, -0.13224, 0],
+						"2.2083": [0, -0.20252, 0],
+						"2.25": [0, -0.28663, 0],
+						"2.2917": [0, -0.38358, 0],
+						"2.5833": [0, -1.27343, 0],
+						"2.7083": [0, -1.63501, 0],
+						"2.75": [0, -1.73444, 0],
+						"2.7917": [0, -1.82, 0],
+						"2.8333": [0, -1.89025, 0],
+						"2.875": [0, -1.94401, 0],
+						"2.9167": [0, -1.98052, 0],
+						"2.9583": [0, -1.99925, 0],
+						"3.0": [0, -2, 0],
+						"3.0417": [0, -1.98345, 0],
+						"3.0833": [0, -1.95107, 0],
+						"3.125": [0, -1.90374, 0],
+						"3.1667": [0, -1.84241, 0],
+						"3.2083": [0, -1.76817, 0],
+						"3.25": [0, -1.68221, 0],
+						"3.5833": [0, -0.7464, 0],
+						"3.75": [0, -0.29517, 0],
+						"3.7917": [0, -0.20554, 0],
+						"3.8333": [0, -0.12933, 0],
+						"3.875": [0, -0.06865, 0],
+						"3.9167": [0, -0.02557, 0],
+						"3.9583": [0, -0.00204, 0],
+						"4.0": [0, 0, 0]
+					}
+				},
+				"flames": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.0": [0, 180, 0],
+						"4.0": [0, 360, 0]
+					}
+				}
+			},
+			"particle_effects": {
+				"0.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				
+				"0.03": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"0.28": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"0.53": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"0.78": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"1.03": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"1.28": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"1.53": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"1.78": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"2.03": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"2.28": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"2.53": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"2.78": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"3.03": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"3.28": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"3.53": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"3.78": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"0.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				}
+			}
+		},
+		"animation.cursed_land.fly5": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"body": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.0417": [0, -0.01023, 0],
+						"0.0833": [0, -0.03576, 0],
+						"0.125": [0, -0.07648, 0],
+						"0.1667": [0, -0.13224, 0],
+						"0.2083": [0, -0.20252, 0],
+						"0.25": [0, -0.28663, 0],
+						"0.2917": [0, -0.38358, 0],
+						"0.5833": [0, -1.27343, 0],
+						"0.7083": [0, -1.63501, 0],
+						"0.75": [0, -1.73444, 0],
+						"0.7917": [0, -1.82, 0],
+						"0.8333": [0, -1.89025, 0],
+						"0.875": [0, -1.94401, 0],
+						"0.9167": [0, -1.98052, 0],
+						"0.9583": [0, -1.99925, 0],
+						"1.0": [0, -2, 0],
+						"1.0417": [0, -1.98345, 0],
+						"1.0833": [0, -1.95107, 0],
+						"1.125": [0, -1.90374, 0],
+						"1.1667": [0, -1.84241, 0],
+						"1.2083": [0, -1.76817, 0],
+						"1.25": [0, -1.68221, 0],
+						"1.5833": [0, -0.7464, 0],
+						"1.75": [0, -0.29517, 0],
+						"1.7917": [0, -0.20554, 0],
+						"1.8333": [0, -0.12933, 0],
+						"1.875": [0, -0.06865, 0],
+						"1.9167": [0, -0.02557, 0],
+						"1.9583": [0, -0.00204, 0],
+						"2.0": [0, 0, 0],
+						"2.0417": [0, -0.01023, 0],
+						"2.0833": [0, -0.03576, 0],
+						"2.125": [0, -0.07648, 0],
+						"2.1667": [0, -0.13224, 0],
+						"2.2083": [0, -0.20252, 0],
+						"2.25": [0, -0.28663, 0],
+						"2.2917": [0, -0.38358, 0],
+						"2.5833": [0, -1.27343, 0],
+						"2.7083": [0, -1.63501, 0],
+						"2.75": [0, -1.73444, 0],
+						"2.7917": [0, -1.82, 0],
+						"2.8333": [0, -1.89025, 0],
+						"2.875": [0, -1.94401, 0],
+						"2.9167": [0, -1.98052, 0],
+						"2.9583": [0, -1.99925, 0],
+						"3.0": [0, -2, 0],
+						"3.0417": [0, -1.98345, 0],
+						"3.0833": [0, -1.95107, 0],
+						"3.125": [0, -1.90374, 0],
+						"3.1667": [0, -1.84241, 0],
+						"3.2083": [0, -1.76817, 0],
+						"3.25": [0, -1.68221, 0],
+						"3.5833": [0, -0.7464, 0],
+						"3.75": [0, -0.29517, 0],
+						"3.7917": [0, -0.20554, 0],
+						"3.8333": [0, -0.12933, 0],
+						"3.875": [0, -0.06865, 0],
+						"3.9167": [0, -0.02557, 0],
+						"3.9583": [0, -0.00204, 0],
+						"4.0": [0, 0, 0]
+					}
+				},
+				"flames": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.0": [0, 180, 0],
+						"4.0": [0, 360, 0]
+					}
+				}
+			},
+			"particle_effects": {
+				"0.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"1.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"2.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.01": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.26": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.51": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"3.76": {
+					"effect": "cursed_flame",
+					"locator": "flame1"
+				},
+				"0.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"0.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"1.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"2.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.02": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.27": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.52": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				"3.77": {
+					"effect": "cursed_flame",
+					"locator": "flame2"
+				},
+				
+				"0.03": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"0.28": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"0.53": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"0.78": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"1.03": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"1.28": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"1.53": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"1.78": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"2.03": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"2.28": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"2.53": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"2.78": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"3.03": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"3.28": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"3.53": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+				"3.78": {
+					"effect": "cursed_flame",
+					"locator": "flame3"
+				},
+
+				"0.04": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"0.29": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"0.54": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"0.79": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"1.04": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"1.29": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"1.54": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"1.79": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"2.04": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"2.29": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"2.54": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"2.79": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"3.04": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"3.29": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"3.54": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"3.79": {
+					"effect": "cursed_flame",
+					"locator": "flame4"
+				},
+				"0.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"0.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"0.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"1.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"1.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"2.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"2.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.0": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.0417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.25": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.2917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.5": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.5417": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				},
+				"3.75": {
+					"effect": "cursed_flame",
+					"locator": "locator"
+				},
+				"3.7917": {
+					"effect": "basic_smoke_particle_flame",
+					"locator": "locator"
+				}
+			}
+		}
+	}
+}

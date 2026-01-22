@@ -1,0 +1,41 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.face_player": {
+            "loop": true,
+            "bones": {
+                "face_player": {
+                    "rotation": [
+                        "query.camera_rotation(0)*-0.25",
+                        "query.rotation_to_camera(1) - query.body_y_rotation",
+                        0
+                    ]
+                }
+            }
+        },
+        "animation.face_player_torch": {
+            "loop": true,
+            "bones": {
+                "face_player": {
+                    "rotation": [
+                        "query.camera_rotation(0)*0",
+                        "query.rotation_to_camera(1) - query.body_y_rotation",
+                        0
+                    ]
+                }
+            }
+        },
+        "animation.face_player_aura": {
+            "loop": true,
+            "bones": {
+                "runas": {
+                    "rotation": [
+                        "query.camera_rotation(0)*0",
+                        "query.rotation_to_camera(1) - query.body_y_rotation",
+                        0
+                    ]
+                }
+            }
+        }
+    }
+}

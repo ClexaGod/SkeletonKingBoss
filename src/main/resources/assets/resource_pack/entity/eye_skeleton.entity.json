@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rt:eye_skeleton",
+      "scripts": {
+        "animate": [
+          {"particle_animation": "query.property('rt:is_visible')"},
+          {"particle_smoke_animation": "query.property('rt:is_visible')"}
+        ]
+      },
+      "animations": {
+        "particle_animation": "animation.eye_skeleton.particles",
+        "particle_smoke_animation": "animation.eye_skeleton_smoke.particles"
+      },
+      "particle_effects": {
+        "rt_eye_particle": "rt:eye_skeleton",
+        "rt_eye_smoke_particle": "rt:eye_smoke",
+        "rt_eye_smoke2_particle": "rt:eye_smoke2"
+      }
+    }
+  }
+}

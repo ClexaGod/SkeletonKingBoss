@@ -1,0 +1,55 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rt:skeleton_cursed",
+      "materials": {
+        "default": "skeleton",
+        "glowin": "glowin"
+      },
+      "textures": {
+        "default": "textures/entity/king_skeleton/dark_skeleton",
+        "glowin": "textures/entity/king_skeleton/glowin"
+      },
+      "geometry": {
+        "default": "geometry.shadow_ghost",
+        "glowin": "geometry.shadow_ghost_c"
+      },
+      "scripts": {
+        "scale": "1",
+        "animate": [
+          "spawn_controller",
+          "tail_animation",
+          "default_animation",
+          "move_animation",
+          "fly_animation",
+          {"look_at_target": "!query.is_emerging"}
+        ]
+      },
+      "animations": {
+        "spawn_controller": "controller.animation.shadow_entitie.spawn",
+
+        "look_at_target": "animation.warden.look_at_target.default",
+        "move_animation": "animation.shadow_ghost.move",
+        "tail_animation": "animation.shadow_ghost.tail",
+        "default_animation": "animation.skeleton_troop.default",
+        "spawn_animation": "animation.shadow_ghost.spawn",
+        "fly_animation": "animation.shadow_ghost.fly",
+        "ataque_animation": "animation.skeleton_troop.ataque"
+      },
+      "render_controllers": [
+        "controller.render.default",
+        "controller.render.shadow_glowin"
+      ],
+      "particle_effects": {
+        "shadow_spawn": "rt:shadow_spawn",
+        "shadow_explosion": "rt:shadow_explosion",
+        "shadow_tail": "rt:shadow_tail"
+      },
+      "spawn_egg": {
+        "base_color": "#ffffff",
+        "overlay_color": "#ce006a"
+      }
+    }
+  }
+}

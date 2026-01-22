@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.shadow_entitie.spawn": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "spawn": "query.is_emerging"
+            }
+          ]
+        },
+        "spawn": {
+          "animations": ["spawn_animation"],
+          "transitions": [
+            {
+              "default": "!query.is_emerging"
+            }
+          ]
+        }
+      }
+    },
+    "controller.animation.shadow_entitie.fly": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "fly": "query.modified_move_speed > 0.2"
+            }
+          ],
+					"blend_transition": 0.5
+        },
+        "fly": {
+          "animations": ["move_animation"],
+          "transitions": [
+            {
+              "default": "query.modified_move_speed < 0.2"
+            }
+          ],
+					"blend_transition": 0.5
+        }
+      }
+    }
+  }
+}

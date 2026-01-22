@@ -1,0 +1,19 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Skeleton King Boss resource pack",
+        "name": "SkeletonKing Boss",
+        "platform_locked" : false,
+        "uuid": "32140762-7302-4c4a-92c0-32bc4920d999",
+        "version": [0, 1, 0],
+        "min_engine_version": [1, 21, 0]
+    },
+    "modules": [
+        {
+            "description": "SkeletonKing Boss resources",
+            "type": "resources",
+            "uuid": "298d364c-ab97-48c3-86e0-8008cb20252a",
+            "version": [0, 1, 0]
+        }
+    ]
+}

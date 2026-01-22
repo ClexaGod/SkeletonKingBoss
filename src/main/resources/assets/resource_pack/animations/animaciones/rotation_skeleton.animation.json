@@ -1,0 +1,13 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.skeleton.rotation": {
+			"loop": true,
+			"bones": {
+				"rotation": {
+					"rotation": [0, "variable.rotation", 0]
+				}
+			}
+		}
+	}
+}

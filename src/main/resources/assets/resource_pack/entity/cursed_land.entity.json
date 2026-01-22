@@ -1,0 +1,54 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "rt:cursed_land",
+      "materials": {
+        "default": "skeleton"
+      },
+      "textures": {
+        "default": "textures/entity/cursed_land/cursed_land"
+      },
+      "geometry": {
+        "default": "geometry.cursed_land"
+      },
+      "scripts": {
+        "animate": [
+          "face_player",
+          "cursed_fog",
+          "ash_particles",
+          {"fly1": "query.variant == 0"},
+          {"fly2": "query.variant == 1"},
+          {"fly3": "query.variant == 2"},
+          {"fly4": "query.variant == 3"},
+          {"fly5": "query.variant == 4"}
+        ],
+        "should_update_effects_offscreen": "1.0"
+      },
+      "animations": {
+        "cursed_fog": "animation.cursed_land.cursed_fog",
+        "ash_particles": "animation.cursed_land.ash_particles",
+        "face_player": "animation.face_player_torch",
+        "fly1": "animation.cursed_land.fly",
+        "fly2": "animation.cursed_land.fly2",
+        "fly3": "animation.cursed_land.fly3",
+        "fly4": "animation.cursed_land.fly4",
+        "fly5": "animation.cursed_land.fly5"
+
+      },
+      "spawn_egg": {
+				"texture": "cursed_land",
+				"texture_index": 0
+			},
+      "particle_effects": {
+        "cursed_flame": "rt:cursed_flame_particle",
+        "cursed_fog": "rt:cursed_fog",
+        "ash_particles": "rt:ash_particles",
+        "basic_smoke_particle_flame": "rt:basic_smoke_particle_flame"
+      },
+      "render_controllers": [
+        "controller.render.cursed_land"
+      ]
+    }
+  }
+}
